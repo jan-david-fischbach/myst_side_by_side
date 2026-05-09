@@ -97,13 +97,18 @@ const plugin = {
             label: label.concat("-output"),
             children: [
               {
-                type: 'embed',
-                source: {
-                  label: id
-                },
-                'remove-output': false,
-                'remove-input': true,
-                children: []
+                type: 'card',
+                children: [
+                  {
+                    type: 'embed',
+                    source: {
+                      label: id
+                    },
+                    'remove-output': false,
+                    'remove-input': true,
+                    children: []
+                  }
+                ]
               }
             ]
           }

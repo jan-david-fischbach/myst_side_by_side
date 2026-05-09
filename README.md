@@ -69,6 +69,20 @@ This creates:
 
 ## Development
 
+### Handling notebook cells with multiple outputs
+
+If a notebook cell emits both figure output and text/stream output, static exports can include both. For robust PDF builds, enable output filtering in your `myst.yml`:
+
+```yaml
+project:
+  settings:
+    output_matplotlib_strings: remove
+    output_stdout: remove
+    output_stderr: remove-warn
+```
+
+This keeps the side-by-side output panel focused on figure output when available.
+
 Build the plugin:
 
 ```bash
