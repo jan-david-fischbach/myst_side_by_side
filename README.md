@@ -34,6 +34,8 @@ Or with the caption option:
 ::::
 ```
 
+NOTE: use with https://github.com/jan-david-fischbach/mystmd/commit/744dbe01c8cfee2bca4c048440b24575cf23f479 to avoid typst syntax errors
+
 ## How it works
 
 The directive transforms your input into the following MyST structure:
